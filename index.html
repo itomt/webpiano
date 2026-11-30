@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Keyboard Piano</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <div>
+          <h1>KEYBOARD PIANO</h1>
+        </div>
+        <div class="controls">
+          <div class="control-group" aria-label="Octave">
+            <span class="control-label">OCTAVE</span>
+            <div class="octave-control">
+              <button id="octaveDownButton" class="octave-button" type="button" aria-label="Decrease by one octave (Left arrow key)" title="←">−</button>
+              <output id="octaveShift" class="octave-value">0</output>
+              <button id="octaveUpButton" class="octave-button" type="button" aria-label="Increase by one octave (Right arrow key)" title="→">+</button>
+            </div>
+          </div>
+          <div class="control-group" aria-label="Sustain">
+            <span class="control-label">SUSTAIN</span>
+            <div class="sustain-row">
+              <button id="sustainButton" class="sustain" type="button" aria-pressed="false">
+                <span class="status-dot"></span>
+                <span id="sustainLabel">OFF</span>
+                <kbd>Space</kbd>
+              </button>
+              <button id="sustainModeButton" class="mode-button" type="button" aria-label="Change sustain mode">
+                Switch
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="stage" aria-label="Piano keyboard">
+        <div class="piano-shell">
+          <div id="visualKeyboard" class="visual-keyboard" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <footer class="help">
+        <span class="range" id="rangeLabel">F#2 – G5</span>
+      </footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
