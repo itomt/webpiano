@@ -2,6 +2,8 @@
 
 A simple browser-based piano for playing with your computer keyboard or an on-screen instrument.
 
+https://itomt.github.io/webpiano/
+
 ## Features
 
 - Play with computer keyboard controls
